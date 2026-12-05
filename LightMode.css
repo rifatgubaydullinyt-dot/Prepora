@@ -1,7 +1,14 @@
+/* Белый фон Dashboard */
 body.light-mode .DashboardContent {
     background: white;
 }
 
+/* Чёрный заголовок */
 body.light-mode .DashboardHeader {
     color: black;
+}
+
+/* Плавная анимация кружка */
+.DarkModeTrack::before {
+    transition: transform 0.3s ease;
 }
