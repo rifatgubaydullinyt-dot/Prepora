@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prepora | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- id — уникальное имя элемента. class — общие стили для нескольких элементов. -->
+    <div class="DashboardLayout">
+
+        <!-- Боковая панель: логотип, меню и переключатель темы -->
+        <aside id="DashboardSidebar" class="DashboardSidebar">
+            <a id="PreporaLogo" class="PreporaLogo" href="index.html">
+                <span class="PreporaLogoIcon" aria-hidden="true">
+                    <span class="PreporaLogoLetter">P</span>
+                </span>
+                <span class="PreporaLogoName">PREPORA</span>
+            </a>
+
+            <nav id="SidebarMenu" class="SidebarMenu" aria-label="Main navigation">
+                <!-- Когда создашь остальные страницы, укажи их адреса в href. -->
+                <a id="DashboardMenu" class="MenuLink" href="index.html" aria-current="page">
+                    Dashboard
+                </a>
+                <a id="PracticeTestsMenu" class="MenuLink" href="#">
+                    Practice Tests
+                </a>
+                <a id="ScoreCalculatorMenu" class="MenuLink" href="#">
+                    Score Calculator
+                </a>
+                <a id="TestHistoryMenu" class="MenuLink" href="#">
+                    Test History
+                </a>
+            </nav>
+
+            <!-- Кнопка показывает тёмную тему. Её состояние можно менять через aria-checked. -->
+            <button id="DarkModeButton" class="DarkModeButton" type="button" role="switch" aria-checked="true">
+                <span>Dark mode</span>
+                <span class="DarkModeTrack" aria-hidden="true"></span>
+            </button>
+        </aside>
+
+        <main id="DashboardContent" class="DashboardContent">
+
+            <!-- Заголовок и подзаголовок страницы -->
+            <header class="DashboardHeader">
+                <h1 id="DashboardTitle" class="DashboardTitle">Dashboard</h1>
+                <p id="DashboardSubtitle" class="DashboardSubtitle">Let’s improve your SAT!</p>
+            </header>
+
+            <!-- Таймер. У каждого числа свой id, чтобы позже обновлять его отдельно. -->
+            <section id="SatCountdown" class="SatCountdown" aria-labelledby="SatCountdownTitle">
+                <h2 id="SatCountdownTitle" class="SatCountdownTitle">
+                    Next SAT exam on <time id="SatExamDate" datetime="2027-03-06">March 6, 2027</time>...
+                </h2>
+
+                <div class="CountdownUnits">
+                    <div class="CountdownUnit">
+                        <span id="CountdownDays" class="CountdownValue">93</span>
+                        <span class="CountdownLabel">Days</span>
+                    </div>
+
+                    <span class="CountdownSeparator" aria-hidden="true">:</span>
+
+                    <div class="CountdownUnit">
+                        <span id="CountdownHours" class="CountdownValue">13</span>
+                        <span class="CountdownLabel">Hours</span>
+                    </div>
+
+                    <span class="CountdownSeparator" aria-hidden="true">:</span>
+
+                    <div class="CountdownUnit">
+                        <span id="CountdownMinutes" class="CountdownValue">07</span>
+                        <span class="CountdownLabel">Minutes</span>
+                    </div>
+
+                    <span class="CountdownSeparator" aria-hidden="true">:</span>
+
+                    <div class="CountdownUnit">
+                        <span id="CountdownSeconds" class="CountdownValue">43</span>
+                        <span class="CountdownLabel">Seconds</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Четыре отдельные карточки статистики с общими стилями StatCard. -->
+            <dl id="ScoreStatistics" class="ScoreStatistics" aria-label="SAT statistics">
+                <div id="BestScoreCard" class="StatCard">
+                    <dt class="StatLabel">Best Score</dt>
+                    <dd id="BestScoreValue" class="StatValue">1490</dd>
+                </div>
+
+                <div id="AverageScoreCard" class="StatCard">
+                    <dt class="StatLabel">Average Score</dt>
+                    <dd id="AverageScoreValue" class="StatValue">1390</dd>
+                </div>
+
+                <div id="TestsCompletedCard" class="StatCard">
+                    <dt class="StatLabel">Tests Completed</dt>
+                    <dd id="TestsCompletedValue" class="StatValue">34</dd>
+                </div>
+
+                <div id="TargetScoreCard" class="StatCard">
+                    <dt class="StatLabel">Target Score</dt>
+                    <dd id="TargetScoreValue" class="StatValue">1520</dd>
+                </div>
+            </dl>
+
+            <!-- Нижний ряд: место для графика и быстрый запуск пробника -->
+            <div class="DashboardBottomRow">
+                <section id="ScoreProgressCard" class="ScoreProgressCard" aria-labelledby="ScoreProgressTitle">
+                    <h2 id="ScoreProgressTitle" class="ScoreProgressTitle">Score Progress</h2>
+                    <!-- Сюда можно вставить график. -->
+                    <div id="ScoreProgressChart" class="ScoreProgressChart"></div>
+                </section>
+
+                <section id="QuickStartCard" class="QuickStartCard" aria-labelledby="QuickStartTitle">
+                    <h2 id="QuickStartTitle" class="QuickStartTitle">Quick Start</h2>
+                    <p id="QuickStartText" class="QuickStartText">Ready for your next mock?</p>
+                    <button id="StartPracticeButton" class="StartPracticeButton" type="button">
+                        Start Practice
+                    </button>
+                    <a id="ViewAllTestsLink" class="ViewAllTestsLink" href="#">View all tests</a>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
