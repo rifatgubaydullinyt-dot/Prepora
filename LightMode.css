@@ -1,0 +1,7 @@
+body.light-mode .DashboardContent {
+    background: white;
+}
+
+body.light-mode .DashboardHeader {
+    color: black;
+}

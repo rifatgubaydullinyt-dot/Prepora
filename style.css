@@ -31,13 +31,15 @@ body {
     font-family: var(--dashboard-font);
 }
 
-h1,
-h2,
-p,
-dl,
-dd {
-    margin: 0;
-}
+   
+
+    h1,
+    h2,
+    p,
+    dl,
+    dd {
+        margin: 0;
+    }
 
 a {
     color: inherit;
